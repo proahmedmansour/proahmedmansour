@@ -1,7 +1,7 @@
 # Hi, I'm Ahmed Mansour 👋
 
 **Technical Lead | Senior Full-Stack .NET Engineer & Architect**  
-📍 Riyadh, Saudi Arabia · 💼 8+ Years Experience · 📦 [NuGet Author (11 Packages · 3.5K+ Downloads)](https://www.nuget.org/profiles/ahmedmanssur)
+📍 Riyadh, Saudi Arabia · 💼 10+ Years Experience · 📦 [NuGet Author (11 Packages · 3.5K+ Downloads)](https://www.nuget.org/profiles/ahmedmanssur)
 
 I architect, modernize, and scale mission-critical **GovTech**, **FinTech**, **Healthcare**, and **multitenant SaaS** platforms—including national platforms serving millions of beneficiaries (**NCGR**, **NHC**, **MoMH / Sakani**).
 
